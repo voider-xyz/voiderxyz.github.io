@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VOIDER – Scheduler</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app">
+  <nav class="nav">
+    <a class="brand" href="index.html">VOIDER</a>
+    <div class="nav-right">
+      <a class="active" href="schedule.html">Scheduler</a>
+      <a href="analytics.html">Analytics</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <div class="topbar">
+    <label class="filebtn">
+      <input id="fileInput" type="file" accept=".csv,text/csv,.tsv,text/tab-separated-values" />
+      <span>Load CSV / TSV</span>
+    </label>
+    <button id="btnBrowseApply" class="btn">Apply</button>
+  </div>
+
+  <main class="browse">
+    <div class="block">
+      <div class="h">Browse shifts</div>
+
+      <div class="browseControls">
+        <div class="field">
+          <span>Mode</span>
+          <select id="browseMode">
+            <option value="rider">Rider</option>
+            <option value="vehicle">Vehicle</option>
+            <option value="location">Location</option>
+            <option value="zone">Zone</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span>Search</span>
+          <input id="browseSearch" placeholder="Type to filter list…" />
+        </div>
+
+        <div class="field">
+          <span>Pick one</span>
+          <select id="browsePick"></select>
+        </div>
+
+        <div class="field">
+          <span>Day</span>
+          <select id="browseDay">
+            <option value="all">All</option>
+            <option value="0">Mon</option>
+            <option value="1">Tue</option>
+            <option value="2">Wed</option>
+            <option value="3">Thu</option>
+            <option value="4">Fri</option>
+            <option value="5">Sat</option>
+            <option value="6">Sun</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span>Time</span>
+          <div class="timeRow">
+            <select id="browseTimeFrom"></select>
+            <span class="muted">→</span>
+            <select id="browseTimeTo"></select>
+          </div>
+        </div>
+      </div>
+
+      <div id="notes" class="notes">Load a file to begin.</div>
+      <div class="statsRow">
+        <div class="kv">Rows <span id="statRows">—</span></div>
+        <div class="kv">Shown <span id="statShown">—</span></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="h" id="browseTitle">Shifts</div>
+      <div id="browseList" class="list"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

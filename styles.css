@@ -1,0 +1,34 @@
+:root{--bg:#0b0f14;--line:#223048;--text:#e8eef7;--muted:#a6b3c6;--panel:rgba(18,26,39,.35)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:14px/1.4 system-ui}
+a{color:inherit;text-decoration:none}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.8px}
+.nav-right a{margin-left:12px;color:var(--muted);padding:6px 8px;border-radius:10px}
+.nav-right a.active{color:var(--text);border:1px solid var(--line);background:rgba(18,26,39,.45)}
+.home{display:grid;place-items:center;height:80vh;padding:18px}
+.home-card{border:1px solid var(--line);background:var(--panel);padding:20px;border-radius:16px;width:min(680px,92vw)}
+.btn{padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(26,42,68,.75);color:var(--text);cursor:pointer}
+.topbar{display:flex;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.filebtn{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:rgba(18,26,39,.55)}
+.filebtn input{display:none}
+.browse{padding:12px;max-width:980px;margin:0 auto}
+.block{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:12px;margin-bottom:12px}
+.h{font-weight:800;margin-bottom:10px}
+.browseControls{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field>span{color:var(--muted);font-size:12px}
+.field input,.field select{background:rgba(18,26,39,.55);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:8px 10px;outline:none}
+.timeRow{display:flex;gap:8px;align-items:center}
+.muted{color:var(--muted)}
+.notes{color:var(--muted);font-size:12px;margin-top:8px}
+.statsRow{display:flex;gap:12px;margin-top:8px;flex-wrap:wrap}
+.kv{display:flex;gap:8px;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:10px}
+.dayGroup{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:rgba(18,26,39,.25)}
+.dayHeader{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(34,48,72,.65)}
+.shiftCard{padding:10px 12px;display:grid;grid-template-columns:92px 1fr;gap:10px;border-top:1px solid rgba(34,48,72,.35)}
+.timeBig{font-weight:900}
+.metaLine{color:var(--muted);font-size:12px;margin-top:2px}
+@media(max-width:640px){.browseControls{grid-template-columns:1fr}.shiftCard{grid-template-columns:84px 1fr}}
